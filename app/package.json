@@ -1,0 +1,10 @@
+{
+  "name": "lumen",
+  "productName": "Lumen",
+  "version": "1.0.0",
+  "description": "Lumen · 全屏沉浸式正在播放",
+  "main": "main.js",
+  "author": "Lumen",
+  "license": "MIT",
+  "private": true
+}

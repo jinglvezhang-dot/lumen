@@ -1,0 +1,13 @@
+# local build / verification artifacts
+node_modules/
+/dist/
+/shots/
+/build/electron*
+/build/portable/
+/build/ud*/
+/build/userdata/
+*.log
+
+# OS noise
+Thumbs.db
+.DS_Store
